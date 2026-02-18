@@ -1,0 +1,35 @@
+:root{
+    --dark-yellow: #99834b;
+    --light-yellow: #fcf2d7;
+    --yellow: #e8c143;
+    --gray: #f8f7f5;
+}
+.text-dark-yellow{
+    color: var(--dark-yellow) !important;
+}
+.text-yellow{
+    color: var(--yellow) !important;
+}
+.bg-light-yellow{
+    background-color: var(--light-yellow) !important;
+}
+.bg-gray{
+    background-color: var(--gray) !important;
+}
+.bg-yellow{
+    background-color: var(--yellow);
+}
+.text-green{
+    color: #2e832f !important;
+}
+.border-yellow{
+    border: 1px solid var(--yellow) !important;
+}
+.letter-spacing{
+    letter-spacing: -2px;
+}
+
+
+.card-w-100{
+    height: 50vh;
+}
